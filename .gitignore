@@ -1,0 +1,32 @@
+# Dependencies & Build
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Java / Maven / Database
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs, Temp & IDE
+*.log
+tsc_output.txt
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+.kilo/
+.azure/

@@ -1,0 +1,7 @@
+{
+  "name": "Smart-AI Resume Analyzer & Job Matcher",
+  "description": "An advanced AI-driven platform for analyzing resumes, calculating ATS scores, and matching candidates to the best-fit job roles using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
