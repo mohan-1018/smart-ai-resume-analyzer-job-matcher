@@ -1,3 +1,16 @@
+<div align="center">
+
+<a href="https://mohan-1018.github.io/smart-ai-resume-analyzer-job-matcher/">
+  <img src="assets/banner.svg" width="100%" alt="smart-ai-resume-analyzer-job-matcher banner" />
+</a>
+
+<br />
+<a href="https://mohan-1018.github.io/smart-ai-resume-analyzer-job-matcher/"><img src="https://img.shields.io/badge/Launch_Live_Site-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Live Site" /></a>
+
+</div>
+
+---
+
 # 🧠 Smart AI Resume Analyzer & Job Matcher
 
 An AI-powered **Skill-Based Career Planning** platform combining a **React 19 + TypeScript** frontend with a **Java 17 Spring Boot 3.3** backend to analyze resumes, compute ATS scores, identify skill gaps, match jobs, and manage candidate applications.
