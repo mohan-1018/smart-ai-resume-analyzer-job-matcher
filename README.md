@@ -3,6 +3,7 @@
 An AI-powered **Skill-Based Career Planning** platform combining a **React 19 + TypeScript** frontend with a **Java 17 Spring Boot 3.3** backend to analyze resumes, compute ATS scores, identify skill gaps, match jobs, and manage candidate applications.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-10B981?logo=opensourceinitiative&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-6DB33F?logo=springboot&logoColor=white)
